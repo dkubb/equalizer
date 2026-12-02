@@ -21,8 +21,8 @@ group :development, :test do
   gem "steep", ">= 1.10"
 
   # Performance regression guards
-  # Duel requires Ruby 3.4 or later
-  gem "duel", ">= 0.3.0" if Gem::Version.new(RUBY_VERSION) >= Gem::Version.new("3.4")
+  # Duel requires Ruby 3.3 or later
+  gem "duel", ">= 0.3.2" if Gem::Version.new(RUBY_VERSION) >= Gem::Version.new("3.3")
 
   # Documentation
   gem "yard", ">= 0.9"
